@@ -1,0 +1,1 @@
+List history data daily, weekly, monthly, quarterly, annual
