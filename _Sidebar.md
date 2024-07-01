@@ -1,4 +1,6 @@
-# Jobs
+
+
+### Jobs
 * a10_get_history.py
 * a11_get_info.py
 * a12_calc_indicators.py
@@ -7,7 +9,7 @@
 * a15_get_actions.py
 * a16_get_inst_holders.py
 
-# Symbol
+### Symbol
 * History
 * Indicators
 * Info
@@ -15,7 +17,7 @@
 * Options
 * Action
 
-# SP500
+### SP500
 * Market Capitalization
 * Most Actives
 * Most Gainers
