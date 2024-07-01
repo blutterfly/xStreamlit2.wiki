@@ -15,7 +15,7 @@
 * Options
 * Action
 
-# SP 500
+# SP500
 * Market Capitalization
 * Most Actives
 * Most Gainers
