@@ -1,5 +1,11 @@
+## Navigation
+* Home
+* Services
+* Projects
+* Contact
+* About
 
-
+## Sidebar
 ### Jobs
 * a10_get_history.py
 * a11_get_info.py
